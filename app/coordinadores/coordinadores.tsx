@@ -3,6 +3,8 @@
 
 import "./coordinadores.css";
 
+import Link from "next/link";
+
 export default function Coordinadores() {
   return (
     <>
@@ -23,7 +25,7 @@ export default function Coordinadores() {
             <a href="#rol">El rol</a>
             <a href="#tareas">Responsabilidades</a>
             <a href="#documentacion">Documentación</a>
-            <a className="nav-documents" href="actas.tsx">
+            <a className="nav-documents" href="/coordinadores/actas">
               Cargar actas ↗
             </a>
           </nav>
@@ -53,7 +55,7 @@ export default function Coordinadores() {
 
               <a
                 className="button button-outline"
-                href="actas.tsx"
+                href="/coordinadores/actas"
               >
                 Ir a la carga de documentos{" "}
                 <span aria-hidden="true">→</span>
@@ -213,7 +215,7 @@ export default function Coordinadores() {
 
             <a
               className="button button-light"
-              href="actas.tsx"
+              href="/coordinadores/actas"
             >
               Ir a la carga de documentos{" "}
               <span aria-hidden="true">→</span>
